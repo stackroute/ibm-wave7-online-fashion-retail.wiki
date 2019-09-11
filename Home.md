@@ -85,20 +85,3 @@ For fashion players, 2019 will be a year of awakening. External shocks to the sy
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
