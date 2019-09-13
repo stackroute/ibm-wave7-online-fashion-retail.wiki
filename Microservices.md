@@ -19,6 +19,7 @@ The closest to a standard definition of microservices is Microservices by James 
 5. manufacturer-service
 6. consumer-service
 7. reports-service
+8. workflow-service
 
 ### user-service:
 user-service performs the registration functionality. It gets the username, email, password and role of the user(Designer, Supplier, Manufacturer, Consumer). This data is published through kafka and uses mongodb to store the data. 
