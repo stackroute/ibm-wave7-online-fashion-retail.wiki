@@ -42,8 +42,8 @@ Enter the following unit definition into the file: [Unit] Requires=network.targe
 
 [Service]
 Type=simple
-ExecStart=/home/ashutosh/kafka/bin/zookeeper-server-start.sh /home/ashutosh/kafka/config/zookeeper.properties
-ExecStop=/home/ashutosh/kafka/bin/zookeeper-server-stop.sh
+ExecStart=/home/sindhura/kafka/bin/zookeeper-server-start.sh /home/sindhura/kafka/config/zookeeper.properties
+ExecStop=/home/sindhure/kafka/bin/zookeeper-server-stop.sh
 Restart=on-abnormal
 [Install]
 WantedBy=multi-user.target
@@ -58,15 +58,15 @@ Enter the following unit definition into the file: [Unit] Requires=zookeeper.ser
 
 [Service]
 Type=simple
-ExecStart=/bin/sh -c '/home/ashutosh/kafka/bin/kafka-server-start.sh /home/ashutosh/kafka/config/server.properties > /home/ashutosh/kafka/kafka.log 2>&1'
-ExecStop=/home/ashutosh/kafka/bin/kafka-server-stop.sh
+ExecStart=/bin/sh -c '/home/sindhura/kafka/bin/kafka-server-start.sh /home/sindhure/kafka/config/server.properties > /home/ashutosh/kafka/kafka.log 2>&1'
+ExecStop=/home/sindhura/kafka/bin/kafka-server-stop.sh
 Restart=on-abnormal
 
 [Install]
 WantedBy=multi-user.target
-The [Unit] section specifies that this unit file depends on zookeeper.service. This will ensure that zookeeper gets started automatically when the kafa service starts.
+The [Unit] section specifies that this unit file depends on zookeeper.service. This will ensure that zookeeper gets started automatically when the kafka service starts.
 
-The [Service] section specifies that systemd should use the kafka-server-start.sh and kafka-server-stop.sh shell files for starting and stopping the service. It also specifies that Kafka should be restarted automatically if it exits abnormally.
+The [Service] section specifies that system should use the kafka-server-start.sh and kafka-server-stop.sh shell files for starting and stopping the service. It also specifies that Kafka should be restarted automatically if it exits abnormally.
 
 Now that the units have been defined, start Kafka with the following command: sudo systemctl start kafka
 
