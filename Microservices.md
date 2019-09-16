@@ -20,6 +20,7 @@ The closest to a standard definition of microservices is Microservices by James 
 6. consumer-service
 7. reports-service
 8. workflow-service
+9. recomendations-service
 
 ### user-service:
 user-service performs the registration functionality. It gets the username, email, password and role of the user(Designer, Supplier, Manufacturer, Consumer). This data is published through kafka and uses mongodb to store the data. 
@@ -42,5 +43,7 @@ consumer-service can view the end products and can add the product to the cart. 
 ### reports-service:
 reports-service consumes the data from user-service, designer-service, consumer-service through kafka. This service provides the data about the number of designers, suppliers, manufacturers registered, number of designs uploaded by the designers, number of products got sold. It uses mongodb to store the data.
 
-### workflow-service:
+### recomendations-service:
+recomendations-service consumes the data from designer-service, supplier-service, manufacturer-service, consumer-service through kafka. This service gives recomendations to the designer-service about suppliers, manufacturers and consumer-service.  It uses mongodb to store the data.
+
 
