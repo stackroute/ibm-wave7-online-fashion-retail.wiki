@@ -1,3 +1,4 @@
+# Issues
 1. Responsiveness for the UI
 2. login-service: hibernate.dialect
 3. login-service: WebSecurityConfig
@@ -6,4 +7,3 @@
 6. In eureka, services aren't getting registered
 7. In AWS, services are running in different ports which aren't mentioned in properties
 8. recomendation-service: Consumption of data from different services through kafka
-9. 
