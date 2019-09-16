@@ -42,3 +42,5 @@ consumer-service can view the end products and can add the product to the cart. 
 ### reports-service:
 reports-service consumes the data from user-service, designer-service, consumer-service through kafka. This service provides the data about the number of designers, suppliers, manufacturers registered, number of designs uploaded by the designers, number of products got sold. It uses mongodb to store the data.
 
+### workflow-service:
+
