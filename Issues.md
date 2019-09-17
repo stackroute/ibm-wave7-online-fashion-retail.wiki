@@ -1,25 +1,54 @@
 # Issues
 
-## Issue 1
+## Issue 
 * Context: Docker compose
 * Issue Description: In Eureka server, unable to register login,manufacturer,supplier microservices . 
 * Solution: Added required dependencies and annotations.
 
-## Issue 2
+## Issue 
 * Context: Login-service
 * Issue Description: Unable to authenticate username and password
 * Solution: Replaced permitAny to permitAll in WebSecurityConfig
 
-## Issue 3
+## Issue 
 * Context: UI responsiveness
 * Issue Description: Unable to get responsive UI
 * Solution: Making the header and footer responsive
 
-## Issue 4
+## Issue 
 * Context:
 * issue Description:
 * Solution:
 
+## Issue 
+* Context:
+* issue Description:
+* Solution:
+
+## Issue 
+* Context:
+* issue Description:
+* Solution:
+
+## Issue 
+* Context:
+* issue Description:
+* Solution:
+
+## Issue 
+* Context:
+* issue Description:
+* Solution:
+
+## Issue 
+* Context:
+* issue Description:
+* Solution:
+
+## Issue 
+* Context:
+* issue Description:
+* Solution:
 1. Responsiveness for the UI
 2. login-service: hibernate.dialect
 3. login-service: WebSecurityConfig
