@@ -16,19 +16,20 @@
 * Solution: Making the header and footer responsive
 
 ## Issue 
-* Context:
-* issue Description:
-* Solution:
+* Context: Kafka
+* issue Description: Cannot consume data from other microservice through kafka
+* Solution: Adding different groupIds for different microservices
 
 ## Issue 
-* Context:
-* issue Description:
-* Solution:
+* Context: Errors in Login-service
+* issue Description: Missing Hibernate.dialect.MYSQL5Dialect
+* Solution: Added hibernate properties in properties
 
 ## Issue 
-* Context:
-* issue Description:
-* Solution:
+* Context: Exceptions
+* issue Description: Exceptions in supplier-service microservice as ClassNotFoundException, 
+  BeanDefinatonNotFoundException
+* Solution: Added Jackson dependency
 
 ## Issue 
 * Context:
