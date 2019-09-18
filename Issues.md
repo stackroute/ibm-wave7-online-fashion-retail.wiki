@@ -2,7 +2,7 @@
 
 ## Issue 
 * Context: Docker compose
-* Issue Description: In Eureka server, unable to register login,manufacturer,supplier microservices . 
+* Issue Description: In Eureka server, unable to register login, manufacturer, supplier microservices . 
 * Solution: Added required dependencies and annotations.
 
 ## Issue 
@@ -32,14 +32,14 @@
 * Solution: Added Jackson dependency
 
 ## Issue 
-* Context:
-* issue Description:
-* Solution:
+* Context: Errors during running the application
+* issue Description: login-service has id as String in POJO but it is Integer in repository 
+* Solution: Two ids are made in login-service JWT token requires integer id and id which is consumed from the user-service is String
 
 ## Issue 
-* Context:
-* issue Description:
-* Solution:
+* Context: supplier-service
+* issue Description: Unable to run the tomcat in supplier-service
+* Solution: Added scope as provided to the tomcat dependency
 
 ## Issue 
 * Context:
